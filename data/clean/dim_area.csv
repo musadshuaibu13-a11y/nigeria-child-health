@@ -1,0 +1,45 @@
+area,level,zone
+Nigeria,Country,
+Abia,State,South East
+Adamawa,State,North East
+Akwa Ibom,State,South South
+Anambra,State,South East
+Bauchi,State,North East
+Bayelsa,State,South South
+Benue,State,North Central
+Borno,State,North East
+Cross River,State,South South
+Delta,State,South South
+Ebonyi,State,South East
+Edo,State,South South
+Ekiti,State,South West
+Enugu,State,South East
+FCT Abuja,State,North Central
+Gombe,State,North East
+Imo,State,South East
+Jigawa,State,North West
+Kaduna,State,North West
+Kano,State,North West
+Katsina,State,North West
+Kebbi,State,North West
+Kogi,State,North Central
+Kwara,State,North Central
+Lagos,State,South West
+Nasarawa,State,North Central
+Niger,State,North Central
+Ogun,State,South West
+Ondo,State,South West
+Osun,State,South West
+Oyo,State,South West
+Plateau,State,North Central
+Rivers,State,South South
+Sokoto,State,North West
+Taraba,State,North East
+Yobe,State,North East
+Zamfara,State,North West
+North Central,Zone,North Central
+North East,Zone,North East
+North West,Zone,North West
+South East,Zone,South East
+South South,Zone,South South
+South West,Zone,South West

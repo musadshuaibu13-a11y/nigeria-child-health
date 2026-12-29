@@ -1,0 +1,11 @@
+indicator_id,indicator,higher_is_worse
+ZERO_DOSE,Zero-dose children (no DPT 1),1
+CH_VACC_C_DP1,DPT 1 coverage,0
+CH_VACC_C_DP3,DPT 3 coverage,0
+CH_VACC_C_MSL,Measles coverage,0
+CH_VACC_C_BAS,Fully vaccinated (8 basic vaccines),0
+CH_VACC_C_OP1,Polio 1 coverage,0
+CH_VACC_C_NON,No vaccine of any kind,1
+ML_PMAL_C_RDT,Malaria prevalence (rapid test),1
+ML_NETC_C_ITN,Children sleeping under a treated net,0
+CM_ECMR_C_U5M,"Under-five deaths per 1,000 births",1
